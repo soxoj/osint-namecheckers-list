@@ -110,6 +110,9 @@ A curated list of tools and sites for **username search**, **account discovery**
 - [Helix](https://github.com/thalha-a9/helix) — Username checker that re-verifies every hit against made-up usernames, then groups accounts that belong together.
   - ~12,000 sites with `--all` (Sherlock, WhatsMyName and Maigret databases plus ~3,700 Mastodon and other fediverse servers; 56 built in) 👍; **control probe** drops any site that also "finds" fake names 👍; lists sites it could not check instead of counting them as "not found" 👍; HIGH/MEDIUM/LOW identity confidence, a username match alone stays LOW; interactive graph; `pipx install helix-osint`.
 
+- [doxxx](https://github.com/legitbizXYZ/doxxx) — Username, email and phone search in one CLI, with recursive pivoting and an MCP server.
+  - 2,593 username modules plus 229 email and 30 phone modules; checks both found and not-found markers, so a blocked request shows as an error rather than a false hit 👍; recursive cross-scan up to 5 hops with confidence scores 👍; Tor and proxy pool, fail-closed; JSON/CSV/PDF export; MCP server for AI agents; no API keys; `pipx install doxxx`.
+
 ## OSINT online tools
 
 Tools you can use without installing anything — web and chat. Many show ads and may log requests.
