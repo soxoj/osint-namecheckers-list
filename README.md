@@ -146,6 +146,9 @@ Tools you can use without installing anything — web and chat. Many show ads an
 
 - [Reverse Username Search](https://reverseusernamesearch.com/) — Browser-based username checker that distinguishes public profile matches from sites it could not verify.
 
+- [Proofile](https://proofile.ai/username-checker) — Browser-based username checker across major social and developer platforms with live RDAP/Wayback domain verification.
+  - Free username and domain checks without an account; lookups run server-side without notifying the target; full public-records dossiers are one-time ($4.99 personal / $49 business diligence, no subscription).
+
 ## Branding
 
 These tools focus on **username availability** and brand/domain squatting checks—not on finding a specific person’s accounts. Marketers often use them for brand protection; many include domain checks alongside social handles.
