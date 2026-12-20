@@ -21,6 +21,8 @@ A curated list of tools and sites for **username search**, **account discovery**
 - [Sherlock](https://github.com/sherlock-project/sherlock) — The original username hunter; mature, widely packaged.
   - 479 sites; batch search 👍; Tor and proxy support 👍; CSV/XLSX/JSON export 👍; custom sites and rules; `pipx install sherlock-project`; also Docker, dnf, Homebrew.
 
+- [sherlock-rs](https://github.com/ashhal-kaleem/sherlock-rs) — Rust port of Sherlock; same 481-site manifest and detection logic, single binary, `cargo install sherlock-osint`.
+
 - [Enola](https://github.com/TheYahya/enola) — Fast Go-based username hunter with modern CLI.
   - 407 sites; Go single binary 👍; Docker support; CSV/JSON export; `go install github.com/theyahya/enola/cmd/enola@latest`.
 
