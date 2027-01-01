@@ -146,6 +146,8 @@ Tools you can use without installing anything — web and chat. Many show ads an
 
 - [Reverse Username Search](https://reverseusernamesearch.com/) — Browser-based username checker that distinguishes public profile matches from sites it could not verify.
 
+- [Max Intel Username Search](https://maxintel.org/username.html) — 76 sites, with a live account check on 64 of them; free, no signup.
+
 ## Branding
 
 These tools focus on **username availability** and brand/domain squatting checks—not on finding a specific person’s accounts. Marketers often use them for brand protection; many include domain checks alongside social handles.
