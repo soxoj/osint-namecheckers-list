@@ -45,7 +45,10 @@ A curated list of tools and sites for **username search**, **account discovery**
 - [social-analyzer](https://github.com/qeeqbox/social-analyzer) — Large-scale username search with layered detection.
   - 999 sites 👍; web UI 👍; multilayer detection (OCR, normal, advanced, special) 👍; metadata extraction; `pip install social-analyzer`; no granular confidence scoring — `maybe` status produces false positives 🚫.
 
-- [nexfil](https://github.com/thewhiteh4t/nexfil) — Lightweight and fast username search.
+-  [social-radar](https://github.com/3141156041-create/social-radar)  -  Username  checker  across  313  platforms.  Disclosure:  I  am  its  author.
+    -  313  sites;  batch  search.
+
+ - [nexfil](https://github.com/thewhiteh4t/nexfil) — Lightweight and fast username search.
   - 328 sites; batch processing 👍; results auto-saved to text files; `pip install nexfil`; no longer maintained (last commit Sep 2023) 🚫.
 
 - [DetectDee](https://github.com/piaolin/DetectDee) — Search by username, email, or phone; written in Go.
